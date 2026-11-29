@@ -139,6 +139,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://foodiano.vercel.app/blog/tag/chefknife</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://foodiano.vercel.app/blog/tag/chefsknifeset</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -199,6 +205,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://foodiano.vercel.app/blog/tag/personalblender</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://foodiano.vercel.app/blog/tag/ricecooker</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -207,6 +219,12 @@
   <url>
     <loc>https://foodiano.vercel.app/blog/tag/sandwichmaker</loc>
     <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://foodiano.vercel.app/blog/tag/siliconebakingmat</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -404,6 +422,18 @@
   <url>
     <loc>https://foodiano.vercel.app/blog/best-ninja-fit-personal-blender-small-families</loc>
     <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foodiano.vercel.app/blog/best-chef-knife-small-families</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foodiano.vercel.app/blog/best-silicone-baking-mat-small-families</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
